@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "server:dev": "node --watch --experimental-strip-types server/index.ts",
+    "server:start": "node --experimental-strip-types server/index.ts",
     "build": "tsc --noEmit -p tsconfig.app.json && vite build",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
-    "test": "vitest run",
+    "test": "vitest run && node --experimental-strip-types --test server/*.test.ts",
     "test:e2e": "playwright test"
   },
   "dependencies": {

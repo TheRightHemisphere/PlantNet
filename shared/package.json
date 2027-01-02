@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "exports": {
-    "./constants/limits": "./src/constants/limits.ts"
+    "./constants/limits": "./src/constants/limits.ts",
+    "./contracts/identification": "./src/contracts/identification.ts"
   },
   "scripts": {
     "build": "pnpm typecheck",
